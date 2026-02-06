@@ -1,0 +1,18 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+SQLAlchemy
+alembic
+psycopg2-binary
+python-jose[cryptography]
+python-multipart
+python-dotenv
+pydantic
+openai
+mcp
+fastmcp
+google-generativeai
+# Pin httpx for Starlette TestClient compatibility (Starlette 0.27 expects httpx<0.28)
+httpx
+bcrypt==4.1.2
+passlib[bcrypt]==1.7.4
